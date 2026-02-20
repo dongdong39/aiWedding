@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Wedding Invitation - Design Preview</title>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wedding Invitation - Design Preview">
+    <meta property="og:description" content="2050년 1월 1일 토요일 오후 1시 11분 | 예식장">
+    <meta property="og:image" content="images/og-image.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wedding Invitation - Design Preview">
+    <meta name="twitter:description" content="2050년 1월 1일 토요일 오후 1시 11분 | 예식장">
+    <meta name="twitter:image" content="images/og-image.jpg">
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 웨딩 커튼 인트로 -->
+    <div class="curtain-overlay" id="curtainOverlay">
+        <div class="curtain curtain-left"></div>
+        <div class="curtain curtain-right"></div>
+    </div>
+
+    <!-- 메인 페이지 -->
+    <main class="main-container">
+        <!-- 첫번째 섹션: 메인 웨딩 사진 -->
+        <section class="section section-hero">
+            <div class="hero-image-container">
+                <img src="images/sources/hero.jpg" alt="웨딩 메인 사진" class="hero-image">
+            </div>
+            <div class="hero-text">
+                <p class="wedding-date">2050. 01. 01 SAT PM 1:11</p>
+                <h1 class="couple-names">신랑 & 신부</h1>
+                <div class="parents-info">
+                    <p class="parent-line"><span class="parent-names">아버지 · 어머니</span>의 아들 <span class="child-name">신랑</span></p>
+                    <p class="parent-line"><span class="parent-names">아버지 · 어머니</span>의 딸 <span class="child-name">신부</span></p>
+                </div>
+                <p class="venue">예식장 이름</p>
+
+                <div class="countdown-container">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countdown-days">0</span>
+                        <span class="countdown-label">일</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countdown-hours">0</span>
+                        <span class="countdown-label">시간</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countdown-minutes">0</span>
+                        <span class="countdown-label">분</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="countdown-seconds">0</span>
+                        <span class="countdown-label">초</span>
+                    </div>
+                </div>
+
+                <div class="calendar-buttons">
+                    <a href="#" class="calendar-btn google-cal" onclick="event.preventDefault(); alert('디자인 미리보기 모드입니다. 실행되지 않습니다.')">구글 캘린더</a>
+                    <button class="calendar-btn apple-cal" onclick="alert('디자인 미리보기 모드입니다. 실행되지 않습니다.')">애플 캘린더</button>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </section>
+
+        <!-- 두번째 섹션: 이미지 -->
+        <section class="section section-story">
+            <div class="story-image-container">
+                <img src="images/sources/story1.jpg" alt="스토리 이미지" class="story-image">
+            </div>
+            <div class="story-text">
+                <h2>우리의 이야기</h2>
+                <p>
+                    서로 다른 길을 걷던 두 사람이<br>
+                    하나의 길을 함께 걷게 되었습니다.<br><br>
+                    여러분을 소중한 자리에 초대합니다.
+                </p>
+            </div>
+            <div class="story-image-container">
+                <img src="images/sources/story2.jpg" alt="우리의 이야기" class="story-image">
+            </div>
+        </section>
+
+        <!-- 세번째 섹션: 사진 컬렉션 -->
+        <section class="section section-gallery">
+            <h2 class="gallery-title">갤러리</h2>
+            <p class="gallery-subtitle">사진을 클릭하시면 크게 보실 수 있습니다</p>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-index="0" data-original="images/sources/gallery1.jpg">
+                    <img src="images/sources/thumbnails/gallery1.jpg" alt="갤러리 사진 1">
+                </div>
+                <div class="gallery-item" data-index="1" data-original="images/sources/gallery2.jpg">
+                    <img src="images/sources/thumbnails/gallery2.jpg" alt="갤러리 사진 2">
+                </div>
+                <div class="gallery-item" data-index="2" data-original="images/sources/gallery3.jpg">
+                    <img src="images/sources/thumbnails/gallery3.jpg" alt="갤러리 사진 3">
+                </div>
+                <div class="gallery-item" data-index="3" data-original="images/sources/gallery4.jpg">
+                    <img src="images/sources/thumbnails/gallery4.jpg" alt="갤러리 사진 4">
+                </div>
+                <div class="gallery-item" data-index="4" data-original="images/sources/gallery5.jpg">
+                    <img src="images/sources/thumbnails/gallery5.jpg" alt="갤러리 사진 5">
+                </div>
+                <div class="gallery-item" data-index="5" data-original="images/sources/gallery6.jpg">
+                    <img src="images/sources/thumbnails/gallery6.jpg" alt="갤러리 사진 6">
+                </div>
+                <div class="gallery-item" data-index="6" data-original="images/sources/gallery7.jpg">
+                    <img src="images/sources/thumbnails/gallery7.jpg" alt="갤러리 사진 7">
+                </div>
+                <div class="gallery-item" data-index="7" data-original="images/sources/gallery8.jpg">
+                    <img src="images/sources/thumbnails/gallery8.jpg" alt="갤러리 사진 8">
+                </div>
+                <div class="gallery-item" data-index="8" data-original="images/sources/gallery9.jpg">
+                    <img src="images/sources/thumbnails/gallery9.jpg" alt="갤러리 사진 9">
+                </div>
+                <div class="gallery-item" data-index="9" data-original="images/sources/gallery10.jpg">
+                    <img src="images/sources/thumbnails/gallery10.jpg" alt="갤러리 사진 10">
+                </div>
+                <div class="gallery-item" data-index="10" data-original="images/sources/gallery11.jpg">
+                    <img src="images/sources/thumbnails/gallery11.jpg" alt="갤러리 사진 11">
+                </div>
+                <div class="gallery-item" data-index="11" data-original="images/sources/gallery12.jpg">
+                    <img src="images/sources/thumbnails/gallery12.jpg" alt="갤러리 사진 12">
+                </div>
+                <div class="gallery-item" data-index="12" data-original="images/sources/gallery13.jpg">
+                    <img src="images/sources/thumbnails/gallery13.jpg" alt="갤러리 사진 13">
+                </div>
+                <div class="gallery-item" data-index="13" data-original="images/sources/gallery14.jpg">
+                    <img src="images/sources/thumbnails/gallery14.jpg" alt="갤러리 사진 14">
+                </div>
+                <div class="gallery-item" data-index="14" data-original="images/sources/gallery15.jpg">
+                    <img src="images/sources/thumbnails/gallery15.jpg" alt="갤러리 사진 15">
+                </div>
+                <div class="gallery-item" data-index="15" data-original="images/sources/gallery16.jpg">
+                    <img src="images/sources/thumbnails/gallery16.jpg" alt="갤러리 사진 16">
+                </div>
+                <div class="gallery-item" data-index="16" data-original="images/sources/gallery17.jpg">
+                    <img src="images/sources/thumbnails/gallery17.jpg" alt="갤러리 사진 17">
+                </div>
+                <div class="gallery-item" data-index="17" data-original="images/sources/gallery18.jpg">
+                    <img src="images/sources/thumbnails/gallery18.jpg" alt="갤러리 사진 18">
+                </div>
+                <div class="gallery-item" data-index="18" data-original="images/sources/gallery19.jpg">
+                    <img src="images/sources/thumbnails/gallery19.jpg" alt="갤러리 사진 19">
+                </div>
+                <div class="gallery-item" data-index="19" data-original="images/sources/gallery20.jpg">
+                    <img src="images/sources/thumbnails/gallery20.jpg" alt="갤러리 사진 20">
+                </div>
+                <div class="gallery-item" data-index="20" data-original="images/sources/gallery21.jpg">
+                    <img src="images/sources/thumbnails/gallery21.jpg" alt="갤러리 사진 21">
+                </div>
+                <div class="gallery-item" data-index="21" data-original="images/sources/gallery22.jpg">
+                    <img src="images/sources/thumbnails/gallery22.jpg" alt="갤러리 사진 22">
+                </div>
+            </div>
+        </section>
+
+        <!-- 네번째 섹션: 오시는 길 -->
+        <section class="section section-location">
+            <h2 class="location-title">오시는 길</h2>
+            <div class="location-info">
+                <p class="location-name">예식장 이름</p>
+                <p class="location-address" id="addressText" onclick="copyAddress()">예식장 주소</p>
+                <div class="location-buttons">
+                    <button class="copy-btn" onclick="alert('디자인 미리보기 모드입니다. 실행되지 않습니다.')">주소 복사</button>
+                    <a href="#" class="map-btn kakao-btn" onclick="event.preventDefault(); alert('디자인 미리보기 모드입니다. 실행되지 않습니다.')">카카오맵</a>
+                    <a href="#" class="map-btn naver-btn" onclick="event.preventDefault(); alert('디자인 미리보기 모드입니다. 실행되지 않습니다.')">네이버지도</a>
+                </div>
+                <span class="copy-toast" id="copyToast">복사되었습니다!</span>
+            </div>
+            <div class="location-map-container">
+                <img src="images/location/location.jpeg" alt="약도" class="location-map">
+            </div>
+        </section>
+
+        <!-- 다섯번째 섹션: 축의금 -->
+        <section class="section section-account">
+            <h2 class="account-title">마음 전하실 곳</h2>
+            <p class="account-subtitle">참석이 어려우신 분들을 위해 비대면으로나마<br>마음을 전하실 수 있도록 안내드립니다.<br>보내주신 정성 소중히 간직하겠습니다.</p>
+
+            <div class="account-accordions">
+                <div class="account-accordion">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>신랑측 계좌번호</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="account-item">
+                            <p class="account-role">신랑</p>
+                            <p class="account-info">OO은행 000-000-000000</p>
+                            <button class="copy-btn" onclick="copyAccount('OO은행 000-000-000000')">복사</button>
+                        </div>
+                        <div class="account-item">
+                            <p class="account-role">아버지</p>
+                            <p class="account-info">OO은행 000-00-000000</p>
+                            <button class="copy-btn" onclick="copyAccount('OO은행 000-00-000000')">복사</button>
+                        </div>
+                        <div class="account-item">
+                            <p class="account-role">어머니</p>
+                            <p class="account-info">OO은행 000-00-000000</p>
+                            <button class="copy-btn" onclick="copyAccount('OO은행 000-00-000000')">복사</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="account-accordion">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>신부측 계좌번호</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="account-item">
+                            <p class="account-role">신부</p>
+                            <p class="account-info">OO은행 00000-0000-00</p>
+                            <button class="copy-btn" onclick="copyAccount('OO은행 00000-0000-00')">복사</button>
+                        </div>
+                        <div class="account-item">
+                            <p class="account-role">아버지</p>
+                            <p class="account-info">OO은행 000000-00-000000</p>
+                            <button class="copy-btn" onclick="copyAccount('OO은행 000000-00-000000')">복사</button>
+                        </div>
+                        <div class="account-item">
+                            <p class="account-role">어머니</p>
+                            <p class="account-info">OO은행 000-00-000000-0</p>
+                            <button class="copy-btn" onclick="copyAccount('OO은행 000-00-000000-0')">복사</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="copy-toast" id="accountToast">복사되었습니다!</span>
+        </section>
+
+        <!-- 여섯번째 섹션: 방명록 -->
+        <section class="section section-guestbook">
+            <h2 class="guestbook-title">방명록</h2>
+            <p class="guestbook-subtitle">축하 메시지를 남겨주세요</p>
+
+            <div class="guestbook-form">
+                <input type="text" id="guestName" placeholder="이름 (최대 20자)" maxlength="20">
+                <input type="password" id="guestPassword" placeholder="비밀번호 (삭제 시 필요)" maxlength="20">
+                <textarea id="guestMessage" placeholder="축하 메시지 (최대 200자)" maxlength="200"></textarea>
+                <button class="guestbook-submit" onclick="submitGuestbook()">등록하기</button>
+            </div>
+
+            <div class="guestbook-list" id="guestbookList">
+                <div class="guestbook-item">
+                    <div class="guestbook-item-header">
+                        <span class="guestbook-item-name">홍길동</span>
+                        <span class="guestbook-item-date">2026.05.01</span>
+                    </div>
+                    <p class="guestbook-item-message">결혼 축하해요! 행복하세요~</p>
+                </div>
+                <div class="guestbook-item">
+                    <div class="guestbook-item-header">
+                        <span class="guestbook-item-name">김철수</span>
+                        <span class="guestbook-item-date">2026.04.30</span>
+                    </div>
+                    <p class="guestbook-item-message">두 분의 앞날을 축복합니다. 행복한 가정 꾸리세요!</p>
+                </div>
+                <div class="guestbook-item">
+                    <div class="guestbook-item-header">
+                        <span class="guestbook-item-name">박지민</span>
+                        <span class="guestbook-item-date">2026.04.29</span>
+                    </div>
+                    <p class="guestbook-item-message">결혼 진심으로 축하드립니다!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 사진 뷰어 모달 -->
+    <div class="photo-viewer" id="photoViewer">
+        <button class="viewer-close" id="viewerClose">&times;</button>
+        <button class="viewer-nav viewer-prev" id="viewerPrev">&#10094;</button>
+        <button class="viewer-nav viewer-next" id="viewerNext">&#10095;</button>
+        <div class="viewer-content" id="viewerContent">
+            <div class="viewer-loading" id="viewerLoading"></div>
+            <img src="" alt="확대 이미지" id="viewerImage">
+        </div>
+        <div class="viewer-counter">
+            <span id="currentIndex">1</span> / <span id="totalCount">22</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
